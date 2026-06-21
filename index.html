@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>For Boo — Six Months</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Ambient floating petals/sparkles canvas -->
+<div class="ambient" id="ambient" aria-hidden="true"></div>
+
+<!-- Floating music toggle -->
+<div class="music-player" id="musicPlayer">
+  <audio id="bgMusic" loop preload="auto">
+    <source src="assets/audio/our-song.mp3" type="audio/mpeg">
+  </audio>
+  <button class="music-toggle" id="musicToggle" aria-label="Play background music" aria-pressed="false">
+    <span class="music-icon music-icon-note">♪</span>
+    <span class="music-bars" aria-hidden="true">
+      <span></span><span></span><span></span>
+    </span>
+  </button>
+  <span class="music-label" id="musicLabel">our song</span>
+</div>
+
+<!-- ============================================= -->
+<!-- ENVELOPE / OPENING SCREEN                      -->
+<!-- ============================================= -->
+<section class="envelope-screen" id="envelopeScreen">
+  <div class="envelope" id="envelope">
+    <div class="envelope-back"></div>
+    <div class="envelope-flap"></div>
+    <div class="envelope-letter">
+      <p class="letter-peek">for my Boo</p>
+    </div>
+    <div class="envelope-seal" id="seal">
+      <span>B</span>
+    </div>
+  </div>
+  <p class="envelope-hint">tap to open</p>
+</section>
+
+<!-- ============================================= -->
+<!-- MAIN CONTENT                                   -->
+<!-- ============================================= -->
+<main class="site" id="site">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-glow"></div>
+    <p class="hero-eyebrow">six months ago, my life got softer</p>
+    <h1 class="hero-title">Happy <span class="script">6th</span> Month<br>Boo<span class="heart">♡</span></h1>
+    <p class="hero-sub">a little corner of the internet that's just for you</p>
+    <div class="hero-scroll">
+      <span></span>
+      <p>scroll, my love</p>
+    </div>
+  </section>
+
+  <!-- LETTER -->
+  <section class="letter-section">
+    <div class="paper">
+      <p class="paper-mark">✿</p>
+      <p class="letter-text" id="letterText">
+        <!-- ===== EDIT YOUR MESSAGE HERE ===== -->
+        My Boo,<br><br>
+        Six months. I keep saying it in my head and it still doesn't feel like enough kaya pa ulit ulit ko paring sasabihing mahal kita boo dont think
+        na magbabago yun or wag na wag mo nang sasabihing di kita love cause it hurts me alot.Every day with you has felt like a little gift I didn't know I needed.
+        Thank you for everything, sana this moment ay patuloy mo parin akong mamahalin at pagkakatiwalaan may slight doubt kaparin sakin eh hopefully
+        6 months of love full of warmest part of my every day life is how you made me of who i am today i love you boooo<br><br>
+        Forever yours,<br>
+        <span class="signature">your baby boo</span>
+        <!-- ===== END EDIT ===== -->
+      </p>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="timeline-section">
+    <h2 class="section-title">our little story <span class="script">so far</span></h2>
+    <p class="section-sub">six months, one thread, a thousand tiny moments</p>
+
+    <div class="timeline" id="timeline">
+      <!-- ===== TIMELINE ITEMS — DUPLICATE THIS BLOCK FOR EACH MOMENT ===== -->
+      <div class="timeline-item">
+        <div class="timeline-dot"><span class="dot-pulse"></span></div>
+        <div class="timeline-card">
+          <span class="card-sparkle">✦</span>
+          <span class="timeline-month">Month 1</span>
+          <h3 class="timeline-title">The day it started</h3>
+          <div class="timeline-photo-wrap">
+            <img src="assets/images/month1.jpg" alt="Month one memory" class="timeline-photo" onerror="this.parentElement.classList.add('img-missing')">
+          </div>
+          <p class="timeline-note">Ang araw ng pinakilala mo ko kila alex at ken super fun ✿</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"><span class="dot-pulse"></span></div>
+        <div class="timeline-card">
+          <span class="card-sparkle">✦</span>
+          <span class="timeline-month">Month 2</span>
+          <h3 class="timeline-title">Getting closer</h3>
+          <div class="timeline-photo-wrap">
+            <img src="assets/images/month2.jpg" alt="Month two memory" class="timeline-photo" onerror="this.parentElement.classList.add('img-missing')">
+          </div>
+          <p class="timeline-note">Panahon ng pagsagot mo sa akin ng oo nabuo ang mundo ko ✿</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"><span class="dot-pulse"></span></div>
+        <div class="timeline-card">
+          <span class="card-sparkle">✦</span>
+          <span class="timeline-month">Month 3</span>
+          <h3 class="timeline-title">A favorite memory</h3>
+          <div class="timeline-photo-wrap">
+            <img src="assets/images/month3.jpg" alt="Month three memory" class="timeline-photo" onerror="this.parentElement.classList.add('img-missing')">
+          </div>
+          <p class="timeline-note">Ang pagsimba natin ng simbang gabi di ko malilimutan gabay parin tayo ni lord ✿</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"><span class="dot-pulse"></span></div>
+        <div class="timeline-card">
+          <span class="card-sparkle">✦</span>
+          <span class="timeline-month">Month 4</span>
+          <h3 class="timeline-title">Something that made you smile</h3>
+          <div class="timeline-photo-wrap">
+            <img src="assets/images/month4.jpg" alt="Month four memory" class="timeline-photo" onerror="this.parentElement.classList.add('img-missing')">
+          </div>
+          <p class="timeline-note">Unang gift ko sayo na ikinatuwa mo nmn papano dahil ayaw matanggal ng chocolate ✿</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"><span class="dot-pulse"></span></div>
+        <div class="timeline-card">
+          <span class="card-sparkle">✦</span>
+          <span class="timeline-month">Month 5</span>
+          <h3 class="timeline-title">Falling deeper</h3>
+          <div class="timeline-photo-wrap">
+            <img src="assets/images/month5.jpg" alt="Month five memory" class="timeline-photo" onerror="this.parentElement.classList.add('img-missing')">
+          </div>
+          <p class="timeline-note">Kasama with the family and friends syempre hindi mawawala ang aliw kung walang baliw ✿</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"><span class="dot-pulse"></span></div>
+        <div class="timeline-card">
+          <span class="card-sparkle">✦</span>
+          <span class="timeline-month">Month 6</span>
+          <h3 class="timeline-title">Right now, with you</h3>
+          <div class="timeline-photo-wrap">
+            <img src="assets/images/month6.jpg" alt="Month six memory" class="timeline-photo" onerror="this.parentElement.classList.add('img-missing')">
+          </div>
+          <p class="timeline-note">At ngayon ikaw parin hanggang sa huli ang aking movie partner i love you boo ✿</p>
+        </div>
+      </div>
+      <!-- ===== END TIMELINE ITEMS ===== -->
+    </div>
+  </section>
+
+  <!-- REASONS / GALLERY OF LOVE NOTES -->
+  <section class="reasons-section">
+    <h2 class="section-title">a few reasons <span class="script">among many</span></h2>
+    <div class="reasons-grid">
+      <div class="reason-card"><span class="reason-icon">☁</span><p>the way na ako nanaman di naman po ako galit i am here to guide</p></div>
+      <div class="reason-card"><span class="reason-icon">✿</span><p>how you remember the little things</p></div>
+      <div class="reason-card"><span class="reason-icon">♡</span><p>your laugh when you're trying not to</p></div>
+      <div class="reason-card"><span class="reason-icon">⋆</span><p>how safe it feels just sitting and laying next to you</p></div>
+      <div class="reason-card"><span class="reason-icon">☽</span><p>you, simply, on any ordinary day</p></div>
+      <div class="reason-card"><span class="reason-icon">✿</span><p>sina bogart and snowy maxie become part of our life too</p></div>
+    </div>
+  </section>
+
+  <!-- CLOSING -->
+  <section class="closing-section">
+    <p class="closing-script">to six months,</p>
+    <p class="closing-script">and to all the ones still coming</p>
+    <button class="closing-button" id="loveButton">tap here, Boo</button>
+    <div class="closing-burst" id="closingBurst"></div>
+    <p class="closing-footer">made with love, just for you ♡</p>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

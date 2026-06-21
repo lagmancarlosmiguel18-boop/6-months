@@ -1,0 +1,14 @@
+Drop your song here, named exactly: our-song.mp3
+
+A few notes:
+- MP3 works out of the box. If you only have another format (m4a, wav),
+  open index.html, find "our-song.mp3" and change the file extension to match.
+- Keep the file reasonably small (under ~8MB ideally) so it loads fast on her phone.
+- I can't include an actual song for you since songs are copyrighted —
+  but free options that are totally fine to use:
+    - A voice memo of YOU singing or talking to her instead of a song (very personal, very "you")
+    - Royalty-free romantic instrumentals from sites like Pixabay Music or YouTube Audio Library
+    - A song you already own / have purchased, for personal use like this
+
+Once "our-song.mp3" is in this folder, opening her envelope will automatically
+start the music — and the little heart button bottom-right lets her pause/play it anytime.
